@@ -1,3 +1,3 @@
 FROM nginx:alpine
-EXPOSE 83
-COPY . /wrong/path.
+EXPOSE 80
+COPY . /usr/share/nginx/html
