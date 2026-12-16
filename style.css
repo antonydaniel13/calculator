@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; background: #1f2937; display: flex; justify-content: center; padding-top: 40px; }
+.calc { background: #111827; padding: 16px; border-radius: 12px; width: 280px; }
+#display { background: #000; color: #fff; font-size: 32px; text-align: right; padding: 16px; border-radius: 8px; margin-bottom: 12px; overflow: hidden; }
+.keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+button { padding: 16px; font-size: 20px; border: 0; border-radius: 8px; background: #374151; color: #fff; cursor: pointer; }
+button:hover { background: #53634b; }
+.op { background: #f5de0ba2; }
+.eq { background: docker rm -f calculator#b91010; }
+.clear { grid-column: span 4; background: #ef447d; }
