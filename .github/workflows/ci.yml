@@ -6,7 +6,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: docker build -t calculator .
-      - run: |
-          docker run -d -p 8080:80 calculator
+      - name: Start container
+        run: docker run -d --name calculator -p 8080:80 calculator
+      - name: Check the calculator page is served
+        run: |
           sleep 3
-          curl --fail http://localhost:8080
+          curl --fail -s http://localhost:8080 | grep "<title>Calculator</title>"
+          curl --fail -s http://localhost:8080/script.js | grep "function calc"
