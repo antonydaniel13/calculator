@@ -4,4 +4,4 @@ services:
     ports:
       - "8080:80"
     volumes:
-      - .:COPY . /wrong/path
+      - .:/usr/share/nginx/html
