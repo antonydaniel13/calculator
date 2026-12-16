@@ -1,0 +1,12 @@
+name: CI
+on: push
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t calculator .
+      - run: |
+          docker run -d -p 8080:80 calculator
+          sleep 3
+          curl --fail http://localhost:8080
